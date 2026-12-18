@@ -1,18 +1,14 @@
-tags
-build*
-*.qm
-.directory
-mysql.cnf
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-web/
+.vite/
+**/.vite/
+*.nimiapp
+.nimi/local/
+coverage/
+
+# Environment & local OS artifacts
+.env*
 .DS_Store
-.idea/
-*.aps
-*.cache
-cmake-build*
-preferences
-compile_commands.json
-.vs/
-.vscode/
-.cache
-.gdb_history
-cockatrice/resources/config/qtlogging.ini
-docs-output/
+Thumbs.db

@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark light;
+
+  /* Cockatrice Crimson & Gilded Brass Brand Palette */
+  --ck-brand: #c82333;
+  --ck-brand-dark: #9e1826;
+  --ck-brand-soft: rgba(200, 35, 51, 0.16);
+  --ck-gold: #dfaa3f;
+  --ck-gold-soft: rgba(223, 170, 63, 0.16);
+
+  /* Default dark tabletop studio palette */
+  --ck-bg-deep: #101218;
+  --ck-bg-playmat: #12171e;
+  --ck-surface: #191d27;
+  --ck-surface-subtle: #202533;
+  --ck-surface-hover: #2a3042;
+  --ck-border: #2c3244;
+  --ck-border-strong: #3e465e;
+  --ck-text: #f0eee8;
+  --ck-text-muted: #adb4c7;
+  --ck-text-soft: #7f879e;
+  --ck-input-bg: #131620;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    color-scheme: light;
+    --ck-bg-deep: #f3efe7;
+    --ck-bg-playmat: #e6dfd2;
+    --ck-surface: #ffffff;
+    --ck-surface-subtle: #f7f4ed;
+    --ck-surface-hover: #ede8dc;
+    --ck-border: #ddd5c5;
+    --ck-border-strong: #c5baa6;
+    --ck-text: #1c1917;
+    --ck-text-muted: #524c44;
+    --ck-text-soft: #787066;
+    --ck-input-bg: #ffffff;
+  }
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --ck-bg-deep: #f3efe7;
+  --ck-bg-playmat: #e6dfd2;
+  --ck-surface: #ffffff;
+  --ck-surface-subtle: #f7f4ed;
+  --ck-surface-hover: #ede8dc;
+  --ck-border: #ddd5c5;
+  --ck-border-strong: #c5baa6;
+  --ck-text: #1c1917;
+  --ck-text-muted: #524c44;
+  --ck-text-soft: #787066;
+  --ck-input-bg: #ffffff;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--ck-bg-deep);
+  color: var(--ck-text);
+  font-family:
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+.ck-playmat-felt {
+  background-color: var(--ck-bg-playmat);
+  background-image:
+    radial-gradient(circle at 25% 20%, rgba(223, 170, 63, 0.08), transparent 48%),
+    radial-gradient(circle at 75% 80%, rgba(200, 35, 51, 0.09), transparent 52%),
+    radial-gradient(circle at 1px 1px, rgba(148, 163, 184, 0.14) 1px, transparent 0);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+}
+
+.ck-input {
+  border-radius: 0.5rem;
+  border: 1px solid var(--ck-border-strong);
+  background-color: var(--ck-input-bg);
+  color: var(--ck-text);
+  outline: none;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.ck-input:focus {
+  border-color: var(--ck-gold);
+  box-shadow: 0 0 0 2px rgba(223, 170, 63, 0.25);
+}
+
+.ck-card-tapped {
+  transform: rotate(90deg) scale(0.92);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ck-border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ck-gold);
+}
