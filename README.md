@@ -1,3 +1,9 @@
+> **Independent Nimi adaptation** of [Cockatrice/Cockatrice](https://github.com/Cockatrice/Cockatrice)
+>
+> Nimi maintains this unofficial fork. No upstream endorsement is implied. [Report issues with this version to Nimi](https://github.com/nimiplatform/nimi/issues).
+>
+> Upstream maintainers are welcome to take over the integration. We honor requests to remove it even when the license allows continued use. [Adaptation policy](https://github.com/nimiplatform/nimi/blob/main/OPEN_SOURCE_ADAPTATIONS.md) · [ecosystem@nimi.ai](mailto:ecosystem@nimi.ai)
+
 # Cockatrice (Nimi Adaptation)
 
 Local-first tabletop TCG deckbuilder, mana curve & exact hypergeometric draw probability studio, interactive solitaire playmat arena, authentic `.cod` XML & `.dec` decklist interchange, and on-demand AI Deck Strategist adapted for Nimi (`managed-web` + `web`).
